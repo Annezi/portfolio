@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Anna Akhmatova Portfolio</title>
 <meta name="description" content="Портфолио мультидисциплинарного дизайнера: AI-визуалы, продуктовый UX/UI, веб.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@1,500&family=Inter+Tight:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.setAttribute("data-lang",(function(){try{var s=localStorage.getItem("aa-lang");if(s==="ru"||s==="en")return s}catch(e){}return (navigator.language||"").toLowerCase().indexOf("ru")===0?"ru":"en"})());</script>
 </head>
@@ -27,31 +27,29 @@
 
 <main>
   <section class="hero">
-    <div class="wrap">
-      <div class="cap-row cap">
-        <span><span data-l="ru">Портфолио 2026</span><span data-l="en">Portfolio 2026</span></span>
-        <span><span data-l="ru">Открыта к проектам</span><span data-l="en">Open to projects</span></span>
-      </div>
+    <figure class="hero-photo"><img src="images/photo.jpg" width="1000" height="1505" alt="Portrait"></figure>
 
-      <h1 class="name">
-        <span data-l="ru"><span class="l1">Анна<i class="aside">(нет, не та)</i></span><span>Ахматова</span></span>
-        <span data-l="en"><span class="l1">Anna<i class="aside">(no, not that one)</i></span><span>Akhmatova</span></span>
-      </h1>
-
-      <div class="hero-grid">
-        <div class="about">
-          <p class="lead">
-            <span data-l="ru">Мультидисциплинарный дизайнер. Делаю AI-визуалы для брендов, проектирую интерфейсы и собираю сайты.</span>
-            <span data-l="en">Multidisciplinary designer. I make AI visuals for brands, design interfaces and build websites.</span>
-          </p>
-          <p class="cap dirs">
-            <span data-l="ru">AI-визуалы / Продуктовый UX/UI / Веб</span>
-            <span data-l="en">AI visuals / Product UX/UI / Web</span>
-          </p>
-        </div>
-        <figure class="portrait"><img src="images/photo.jpg" width="480" height="600" alt="Portrait"></figure>
-      </div>
+    <div class="name-wrap">
+      <p class="aside"><span data-l="ru">(нет, не та)</span><span data-l="en">(no, not that one)</span></p>
+      <h1 class="name"><span data-l="ru">Анна Ахматова</span><span data-l="en">Anna Akhmatova</span></h1>
     </div>
+
+    <p class="cap-row mono">
+      <span><span data-l="ru">Портфолио 2022 — 2026</span><span data-l="en">Portfolio 2022 — 2026</span></span>
+      <span><span data-l="ru">Открыта к проектам</span><span data-l="en">Open to projects</span></span>
+    </p>
+
+    <div class="lead-block">
+      <p class="lead">
+        <span data-l="ru">Мультидисциплинарный дизайнер. Делаю <em>AI-визуалы</em> для брендов, проектирую интерфейсы и собираю сайты.</span>
+        <span data-l="en">Multidisciplinary designer. I make <em>AI visuals</em> for brands, design interfaces and build websites.</span>
+      </p>
+    </div>
+
+    <p class="dirs mono">
+      <span data-l="ru"><span class="row">AI-визуалы</span><span class="row">Продуктовый UX/UI</span><span class="row">Веб</span></span>
+      <span data-l="en"><span class="row">AI visuals</span><span class="row">Product UX/UI</span><span class="row">Web</span></span>
+    </p>
   </section>
 
   <!-- Cases are rendered from projects.js -->
@@ -59,37 +57,35 @@
 
   <section class="details" id="details" aria-label="Details">
     <div class="wrap">
-      <div class="cols">
-        <div>
-          <h3 class="cap"><span data-l="ru">Направления</span><span data-l="en">Focus areas</span></h3>
-          <dl>
-            <div><dt>AI Visual Creation</dt><dd><span data-l="ru">Предметная съёмка, виртуальные фотосессии, рекламные визуалы, визуальные концепции.</span><span data-l="en">Product photography, virtual photoshoots, advertising visuals, visual concepts.</span></dd></div>
-            <div><dt>Product &amp; UX/UI Design</dt><dd><span data-l="ru">Исследования, пользовательские сценарии, интерфейсы, прототипы, дизайн-системы.</span><span data-l="en">Research, user flows, interfaces, prototypes, design systems.</span></dd></div>
-            <div><dt>Web &amp; AI-assisted Frontend</dt><dd><span data-l="ru">Сайты и лендинги, адаптивные макеты, MVP, из дизайна в код.</span><span data-l="en">Websites and landing pages, responsive layouts, MVPs, design to code.</span></dd></div>
-          </dl>
-        </div>
-        <div>
-          <h3 class="cap"><span data-l="ru">Инструменты</span><span data-l="en">Tools</span></h3>
-          <dl>
-            <div><dt><span data-l="ru">Генерация изображений</span><span data-l="en">Image generation</span></dt><dd>Midjourney, ChatGPT Image Generation</dd></div>
-            <div><dt><span data-l="ru">Графика и дизайн</span><span data-l="en">Graphics and design</span></dt><dd>Adobe Photoshop, Figma</dd></div>
-            <div><dt><span data-l="ru">Веб</span><span data-l="en">Web</span></dt><dd>Tilda, HTML, CSS, React</dd></div>
-            <div><dt><span data-l="ru">AI-разработка</span><span data-l="en">AI development</span></dt><dd>Cursor, Claude Code</dd></div>
-            <div><dt><span data-l="ru">AI-ассистенты</span><span data-l="en">AI assistants</span></dt><dd>ChatGPT, Claude, Gemini</dd></div>
-            <div><dt><span data-l="ru">Видео и контент</span><span data-l="en">Video and content</span></dt><dd>CapCut</dd></div>
-          </dl>
-        </div>
-        <div>
-          <h3 class="cap"><span data-l="ru">Опыт и образование</span><span data-l="en">Experience and education</span></h3>
-          <dl>
-            <div><dt>2025 — <span data-l="ru">н. в.</span><span data-l="en">now</span></dt><dd><span data-l="ru"><b>Фриланс.</b> AI Visual Creator, мультидисциплинарный дизайнер</span><span data-l="en"><b>Freelance.</b> AI Visual Creator, multidisciplinary designer</span></dd></div>
-            <div><dt>2025 — 2026</dt><dd><span data-l="ru"><b>Morizo.</b> UX/UI и веб-дизайнер, визуальный контент</span><span data-l="en"><b>Morizo.</b> UX/UI and web designer, visual content</span></dd></div>
-            <div><dt>2024 — 2025</dt><dd><span data-l="ru"><b>Ташир Пицца.</b> Продуктовый дизайнер</span><span data-l="en"><b>Tashir Pizza.</b> Product designer</span></dd></div>
-            <div><dt>2022 — <span data-l="ru">н. в.</span><span data-l="en">now</span></dt><dd><span data-l="ru"><b>Частная практика.</b> Аутстаф- и pet-проекты: продуктовый дизайн, UX/UI, веб</span><span data-l="en"><b>Private practice.</b> Outstaff and pet projects: product design, UX/UI, web</span></dd></div>
-            <div><dt>2026</dt><dd><span data-l="ru"><b>НИУ ВШЭ, Нижний Новгород.</b> Дизайн, UX/UI-дизайн и Frontend-разработка</span><span data-l="en"><b>HSE University, Nizhny Novgorod.</b> Design, UX/UI design and frontend development</span></dd></div>
-            <div><dt><span data-l="ru">Языки</span><span data-l="en">Languages</span></dt><dd><span data-l="ru">Русский — родной, английский — B2</span><span data-l="en">Russian — native, English — B2</span></dd></div>
-          </dl>
-        </div>
+      <div class="drow">
+        <p class="k mono"><span data-l="ru">Направления</span><span data-l="en">Focus areas</span></p>
+        <dl class="v grid3">
+          <div><dt>AI Visual Creation</dt><dd><span data-l="ru">Предметная съёмка, виртуальные фотосессии, рекламные визуалы, визуальные концепции.</span><span data-l="en">Product photography, virtual photoshoots, advertising visuals, visual concepts.</span></dd></div>
+          <div><dt>Product &amp; UX/UI Design</dt><dd><span data-l="ru">Исследования, пользовательские сценарии, интерфейсы, прототипы, дизайн-системы.</span><span data-l="en">Research, user flows, interfaces, prototypes, design systems.</span></dd></div>
+          <div><dt>Web &amp; AI-assisted Frontend</dt><dd><span data-l="ru">Сайты и лендинги, адаптивные макеты, MVP, из дизайна в код.</span><span data-l="en">Websites and landing pages, responsive layouts, MVPs, design to code.</span></dd></div>
+        </dl>
+      </div>
+      <div class="drow">
+        <p class="k mono"><span data-l="ru">Инструменты</span><span data-l="en">Tools</span></p>
+        <dl class="v grid3">
+          <div><dt><span data-l="ru">Генерация изображений</span><span data-l="en">Image generation</span></dt><dd>Midjourney, ChatGPT Image Generation</dd></div>
+          <div><dt><span data-l="ru">Графика и дизайн</span><span data-l="en">Graphics and design</span></dt><dd>Adobe Photoshop, Figma</dd></div>
+          <div><dt><span data-l="ru">Веб</span><span data-l="en">Web</span></dt><dd>Tilda, HTML, CSS, React</dd></div>
+          <div><dt><span data-l="ru">AI-разработка</span><span data-l="en">AI development</span></dt><dd>Cursor, Claude Code</dd></div>
+          <div><dt><span data-l="ru">AI-ассистенты</span><span data-l="en">AI assistants</span></dt><dd>ChatGPT, Claude, Gemini</dd></div>
+          <div><dt><span data-l="ru">Видео и контент</span><span data-l="en">Video and content</span></dt><dd>CapCut</dd></div>
+        </dl>
+      </div>
+      <div class="drow">
+        <p class="k mono"><span data-l="ru">Опыт и образование</span><span data-l="en">Experience and education</span></p>
+        <ul class="v exp">
+          <li><span class="y">2025 — <span data-l="ru">н. в.</span><span data-l="en">now</span></span><span><span data-l="ru"><b>Фриланс.</b> AI Visual Creator, мультидисциплинарный дизайнер</span><span data-l="en"><b>Freelance.</b> AI Visual Creator, multidisciplinary designer</span></span></li>
+          <li><span class="y">2025 — 2026</span><span><span data-l="ru"><b>Morizo.</b> UX/UI и веб-дизайнер, визуальный контент</span><span data-l="en"><b>Morizo.</b> UX/UI and web designer, visual content</span></span></li>
+          <li><span class="y">2024 — 2025</span><span><span data-l="ru"><b>Ташир Пицца.</b> Продуктовый дизайнер</span><span data-l="en"><b>Tashir Pizza.</b> Product designer</span></span></li>
+          <li><span class="y">2022 — <span data-l="ru">н. в.</span><span data-l="en">now</span></span><span><span data-l="ru"><b>Частная практика.</b> Аутстаф- и pet-проекты: продуктовый дизайн, UX/UI, веб</span><span data-l="en"><b>Private practice.</b> Outstaff and pet projects: product design, UX/UI, web</span></span></li>
+          <li><span class="y">2026</span><span><span data-l="ru"><b>НИУ ВШЭ, Нижний Новгород.</b> Дизайн, UX/UI-дизайн и Frontend-разработка</span><span data-l="en"><b>HSE University, Nizhny Novgorod.</b> Design, UX/UI design and frontend development</span></span></li>
+          <li><span class="y"><span data-l="ru">Языки</span><span data-l="en">Languages</span></span><span><span data-l="ru">Русский — родной, английский — B2</span><span data-l="en">Russian — native, English — B2</span></span></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -97,16 +93,16 @@
 
 <footer class="contact" id="contact">
   <div class="wrap">
-    <p class="big"><span data-l="ru">Давайте сделаем что-нибудь вместе.</span><span data-l="en">Let’s make something together.</span></p>
+    <p class="big"><span data-l="ru">Давайте сделаем что-нибудь <span class="r">вместе</span>.</span><span data-l="en">Let’s make something <span class="r">together</span>.</span></p>
     <dl class="clist">
-      <div><dt class="cap">Telegram</dt><dd><a href="https://t.me/deadnez" target="_blank" rel="noopener">@deadnez</a></dd></div>
-      <div><dt class="cap">Email</dt><dd><a href="mailto:ax.annushka@yandex.ru">ax.annushka@yandex.ru</a></dd></div>
-      <div><dt class="cap">Behance</dt><dd><a href="https://www.behance.net/anezzzi" target="_blank" rel="noopener">behance.net/anezzzi</a></dd></div>
-      <div><dt class="cap">Dprofile</dt><dd><a href="https://dprofile.ru/annezi" target="_blank" rel="noopener">dprofile.ru/annezi</a></dd></div>
+      <div><dt class="mono">Telegram</dt><dd><a href="https://t.me/deadnez" target="_blank" rel="noopener">@deadnez</a></dd></div>
+      <div><dt class="mono">Email</dt><dd><a href="mailto:ax.annushka@yandex.ru">ax.annushka@yandex.ru</a></dd></div>
+      <div><dt class="mono">Behance</dt><dd><a href="https://www.behance.net/anezzzi" target="_blank" rel="noopener">behance.net/anezzzi</a></dd></div>
+      <div><dt class="mono">Dprofile</dt><dd><a href="https://dprofile.ru/annezi" target="_blank" rel="noopener">dprofile.ru/annezi</a></dd></div>
     </dl>
     <div class="fine">
       <p><span data-l="ru">Работаю удалённо с брендами, агентствами, стартапами и частными клиентами.</span><span data-l="en">I work remotely with brands, agencies, startups and private clients.</span></p>
-      <p class="note"><span data-l="ru">Ахматова — псевдоним. Первая Анна Ахматова тоже начинала с него.</span><span data-l="en">Akhmatova is a pen name. The first Anna Akhmatova started with one too.</span></p>
+      <p class="note"><span data-l="ru">Ахматова — псевдоним, который стал отличительной чертой.</span><span data-l="en">Akhmatova is a pen name that became a distinguishing feature.</span></p>
     </div>
   </div>
 </footer>
