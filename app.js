@@ -38,16 +38,16 @@
       p.images.forEach(function (im) {
         var o = typeof im === "string" ? { src: im } : im;
         var dim = o.w && o.h ? ' width="' + o.w + '" height="' + o.h + '"' : "";
-        var ar = o.w && o.h ? ' style="aspect-ratio:' + o.w + "/" + o.h + '"' : "";
+        var ar = o.w && o.h ? ' style="--ar:' + (o.w / o.h).toFixed(4) + '"' : "";
         var alt = (o.ref ? "Reference: " : "") + (o.alt || plain(p.title));
-        out.push('<figure class="slide' + (o.ref ? " ref" : "") + '"' + (o.ref ? ' data-ref="1"' : "") + ">" +
+        out.push('<figure class="slide' + (o.ref ? " ref" : "") + '"' + (o.ref ? ' data-ref="1"' : "") + ar + ">" +
           (o.ref ? '<figcaption class="rlabel">' + bi({ ru: "Референс", en: "Reference" }) + "</figcaption>" : "") +
-          '<div class="shot"' + ar + '><img src="' + esc(o.src) + '" alt="' + esc(alt) + '"' + dim + ' loading="lazy" decoding="async" draggable="false"></div></figure>');
+          '<div class="shot"><img src="' + esc(o.src) + '" alt="' + esc(alt) + '"' + dim + ' loading="lazy" decoding="async" draggable="false"></div></figure>');
       });
     } else {
       var n = p.slots || 3;
       for (var i = 1; i <= n; i++) {
-        out.push('<figure class="slide"><div class="shot ph" style="aspect-ratio:3/4" data-n="(' + pad(i) + ')"></div></figure>');
+        out.push('<figure class="slide"><div class="shot ph" data-n="(' + pad(i) + ')"></div></figure>');
       }
     }
     return out.join("");
